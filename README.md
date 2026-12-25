@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey, I'm Bimjom118 💡
 
-<!--
-**Bimjom118/Bimjom118** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder · C++ & Python
 
-Here are some ideas to get you started:
+> Sup! Exploring compilers and runtimes. Mostly TypeScript & Next.js. Enjoys swimming and traveling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Enjoys synths
+- A firm believer in good documentation
+- Julia, TypeScript, React & Node.js, Swift & iOS, PHP, JavaScript & React
+- developer tooling
+- automation
+- self-hosting
+- 🗣️ Native Japanese, fluent Latvian
+- 🔭 Currently building a home lab setup
